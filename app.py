@@ -1,2 +1,5 @@
 print("App v1.0")
 print("Adding auth logic...")
+print("Login form added")
+print("Login typo fixed")
+print("Password validation added")
